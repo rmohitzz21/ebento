@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install)",
+      "Bash(node --check:*)",
+      "Bash(for f in src/models/*.js src/services/*.js src/controllers/*.js src/routes/*.js src/middleware/*.js src/utils/*.js src/config/*.js src/validations/*.js)",
+      "Bash(do node --check \"$f\")",
+      "Bash(echo:*)",
+      "Bash(done)",
+      "Bash(node -e:*)"
+    ]
+  }
+}
